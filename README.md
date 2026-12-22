@@ -1,86 +1,106 @@
- <div align="center">
+&#x20;\<div align="center">
 
-### Hey there! 👋 I'm Fadly
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=FADLY&fontSize=60&fontColor=C4B5FD&fontAlignY=45&desc=FULL%20STACK%20DEVELOPER&descSize=13&descColor=9CA3AF&descAlignY=68](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=180\&section=header\&text=FADLY\&fontSize=60\&fontColor=C4B5FD\&fontAlignY=45\&desc=FULL%20STACK%20DEVELOPER\&descSize=13\&descColor=9CA3AF\&descAlignY=68)" width="100%" />
 
-**Full Stack Developer | Informatics Student**
+\<br/>
 
-I enjoy turning ideas into functional digital experiences.
+**Building digital experiences with purpose.**
 
-Passionate about building web applications, mobile apps, backend systems, and exploring creative UI/UX solutions.
+I’m Fadly, an Informatics Student and Full Stack Developer
+interested in creating functional, intuitive, and meaningful applications.
 
-*Learning, building, and improving one project at a time.*
+[GitHub](https://github.com/Fadly-Nur-Al-Ghifari) · Web Development · Mobile Development
 
-</div>
-
----
-
-## 🌌 About Me
-
-- 💻 Interested in Full Stack Development.
-- 🌐 Exploring Web Development and Backend Engineering.
-- 📱 Building and learning Mobile Applications.
-- 🗄️ Interested in Database Design and Management.
-- 🎨 Enjoy creating clean and user-friendly interfaces.
-- 🚀 Always learning new technologies and improving my skills.
+\</div>
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
 
-### Programming Languages
+```text
+Name       Fadly
+Role       Full Stack Developer
+Education  Informatics Student
+Interests  Web, Mobile, Backend, Database & UI/UX
+Focus      Learning through building real projects
+```
 
-### Frameworks & Development Tools
+I believe good software is not only about writing code,
+but also about solving problems and creating better experiences.
 
-### Database
-
----
-
-## 🚀 Featured Projects
-
-### 🌐 Web Development
-
-- [webtugas](https://github.com/Fadly-Nur-Al-Ghifari/webtugas) — HTML and CSS learning project.
-- [Fadly](https://github.com/Fadly-Nur-Al-Ghifari/Fadly) — Programming and web development exercises.
-
-### 📚 Other Areas of Interest
-
-- Web-based Information Systems
-- Mobile Attendance Applications
-- Decision Support Systems
-- Database Management Systems
+Currently exploring different technologies, improving my development skills, and turning ideas into practical applications.
 
 ---
 
-## 📊 GitHub Statistics
+## Technologies
 
-<div align="center">
+**Languages**
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fadly-Nur-Al-Ghifari&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,python,java,dart,html,css](https://skillicons.dev/icons?i=php,python,java,dart,html,css)" />
+\</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Fadly-Nur-Al-Ghifari&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9)
+**Frameworks & Tools**
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Fadly-Nur-Al-Ghifari&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,git,github,vscode](https://skillicons.dev/icons?i=flutter,git,github,vscode)" />
+\</p>
 
-</div>
+**Database**
 
----
-
-## 🌱 Currently Learning
-
-- Building scalable web applications.
-- Improving backend development skills.
-- Exploring Flutter mobile development.
-- Understanding better database architecture.
-- Creating modern and responsive UI/UX designs.
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" /> \</p>
 
 ---
 
-<div align="center">
+## Selected Works
 
-### ✨ Thanks for visiting my profile!
+A collection of projects, experiments, and learning journeys.
 
-*"Great things are built one line of code at a time."*
+| Project                                                      | Description                               |
+| ------------------------------------------------------------ | ----------------------------------------- |
+| [webtugas](https://github.com/Fadly-Nur-Al-Ghifari/webtugas) | HTML & CSS learning project               |
+| [Fadly](https://github.com/Fadly-Nur-Al-Ghifari/Fadly)       | Programming and web development exercises |
 
-**Let's build something meaningful.**
+*More projects and experiments coming soon.*
 
-</div>
+---
+
+## GitHub Overview
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Fadly-Nur-Al-Ghifari&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=C4B5FD&text_color=9CA3AF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Fadly-Nur-Al-Ghifari\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=C4B5FD\&icon_color=C4B5FD\&text_color=9CA3AF\&rank_icon=github)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Fadly-Nur-Al-Ghifari&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=9CA3AF](https://github-readme-stats.vercel.app/api/top-langs/?username=Fadly-Nur-Al-Ghifari\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=C4B5FD\&text_color=9CA3AF)" />
+
+\</div>
+
+---
+
+## Currently Exploring
+
+- Building modern and responsive web applications.
+- Developing mobile applications with Flutter.
+- Improving backend architecture and API development.
+- Designing efficient database structures.
+- Creating intuitive and user-friendly interfaces.
+
+---
+
+\<div align="center">
+
+\<br/>
+
+*“Consistency turns small progress into meaningful growth.”*
+
+\<br/>
+
+**Thanks for stopping by.**
+
+\<sub>Designed with curiosity and built with code.\</sub>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=65&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=65\&section=footer)" width="100%" />
+
+\</div>
