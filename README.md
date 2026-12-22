@@ -1,54 +1,66 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=FADLY&fontSize=60&fontColor=C4B5FD&fontAlignY=45&desc=FULL%20STACK%20DEVELOPER&descSize=13&descColor=9CA3AF&descAlignY=68](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=180\&section=header\&text=FADLY\&fontSize=60\&fontColor=C4B5FD\&fontAlignY=45\&desc=FULL%20STACK%20DEVELOPER\&descSize=13\&descColor=9CA3AF\&descAlignY=68)" width="100%" />
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=FADLY&fontSize=60&fontColor=C4B5FD&fontAlignY=45&desc=FULL%20STACK%20DEVELOPER&descSize=13&descColor=9CA3AF&descAlignY=68)
 
-\<br/>
+<br/>
 
-**Building digital experiences with purpose.**
+### Building digital experiences with purpose.
 
-I’m Fadly, an Informatics Student and Full Stack Developer
-interested in creating functional, intuitive, and meaningful applications.
+I'm Fadly, an Informatics Student and Full Stack Developer interested in creating functional, intuitive, and meaningful applications.
 
-[GitHub](https://github.com/Fadly-Nur-Al-Ghifari) · Web Development · Mobile Development
+[GitHub Profile](https://github.com/Fadly-Nur-Al-Ghifari) · Web Development · Mobile Development
 
-\</div>
+</div>
 
 ---
 
 ## About Me
 
-```text
-Name       Fadly
-Role       Full Stack Developer
-Education  Informatics Student
-Interests  Web, Mobile, Backend, Database & UI/UX
-Focus      Learning through building real projects
-```
+I'm passionate about technology and enjoy exploring different areas of software development.
 
-I believe good software is not only about writing code,
-but also about solving problems and creating better experiences.
+- Full Stack Development
+- Web and Mobile Application Development
+- Backend Engineering
+- Database Design and Management
+- UI/UX Design
 
-Currently exploring different technologies, improving my development skills, and turning ideas into practical applications.
+I believe good software is not only about writing code, but also about solving problems and creating better experiences.
 
 ---
 
-## Technologies
+## Technologies & Tools
 
-**Languages**
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,python,java,dart,html,css](https://skillicons.dev/icons?i=php,python,java,dart,html,css)" />
-\</p>
+<div align="left">
 
-**Frameworks & Tools**
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,git,github,vscode](https://skillicons.dev/icons?i=flutter,git,github,vscode)" />
-\</p>
+</div>
+
+**Frameworks & Development Tools**
+
+<div align="left">
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+</div>
 
 **Database**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" /> \</p>
+<div align="left">
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+</div>
 
 ---
 
@@ -56,10 +68,10 @@ Currently exploring different technologies, improving my development skills, and
 
 A collection of projects, experiments, and learning journeys.
 
-| Project                                                      | Description                               |
-| ------------------------------------------------------------ | ----------------------------------------- |
-| [webtugas](https://github.com/Fadly-Nur-Al-Ghifari/webtugas) | HTML & CSS learning project               |
-| [Fadly](https://github.com/Fadly-Nur-Al-Ghifari/Fadly)       | Programming and web development exercises |
+| Project | Description |
+|:--|:--|
+| [webtugas](https://github.com/Fadly-Nur-Al-Ghifari/webtugas) | HTML & CSS learning project |
+| [Fadly](https://github.com/Fadly-Nur-Al-Ghifari/Fadly) | Programming and web development exercises |
 
 *More projects and experiments coming soon.*
 
@@ -67,13 +79,13 @@ A collection of projects, experiments, and learning journeys.
 
 ## GitHub Overview
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Fadly-Nur-Al-Ghifari&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=C4B5FD&text_color=9CA3AF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Fadly-Nur-Al-Ghifari\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=C4B5FD\&icon_color=C4B5FD\&text_color=9CA3AF\&rank_icon=github)" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fadly-Nur-Al-Ghifari&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=C4B5FD&text_color=9CA3AF&rank_icon=github)
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Fadly-Nur-Al-Ghifari&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=9CA3AF](https://github-readme-stats.vercel.app/api/top-langs/?username=Fadly-Nur-Al-Ghifari\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=C4B5FD\&text_color=9CA3AF)" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Fadly-Nur-Al-Ghifari&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=9CA3AF)
 
-\</div>
+</div>
 
 ---
 
@@ -87,20 +99,16 @@ A collection of projects, experiments, and learning journeys.
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<br/>
-
-*“Consistency turns small progress into meaningful growth.”*
-
-\<br/>
+*Consistency turns small progress into meaningful growth.*
 
 **Thanks for stopping by.**
 
-\<sub>Designed with curiosity and built with code.\</sub>
+<sub>Designed with curiosity and built with code.</sub>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=65&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=65\&section=footer)" width="100%" />
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=65&section=footer)
 
-\</div>
+</div>
